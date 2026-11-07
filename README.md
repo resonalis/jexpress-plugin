@@ -2,7 +2,7 @@
 
 J-Express is a browser-based application for exploring and analyzing numeric matrices: gene expression, bulk and single-cell RNA-seq, proteomics and text embeddings. This repository provides a shared J-Express MCP integration and five scientific analysis skills for AI assistants, including Claude and ChatGPT. The skills guide AI-assisted, reproducible workflows using J-Express tools. Claude plugin installation is available; ChatGPT plugin packaging and public listing are being validated.
 
-**Status: preview (0.1.0).** The skills are still being validated against the J-Express tools. They have not been scientifically validated, and their results should be reviewed by someone qualified to judge them.
+**Status: preview (0.1.1).** The skills are still being validated against the J-Express tools. They have not been scientifically validated, and their results should be reviewed by someone qualified to judge them.
 
 ## What's included
 
@@ -27,7 +27,7 @@ Each skill states what J-Express can and cannot do today. For example, inferenti
 
 ## Install and availability
 
-**ChatGPT:** J-Express can already be connected through its MCP endpoint in supported ChatGPT clients. The J-Express plugin package has been prepared for OpenAI directory review; approval and public availability remain pending. The same five scientific skills are intended to be reused, but automatic skill loading has not yet been verified. See the [ChatGPT submission materials](chatgpt/) and [verification report](chatgpt/VERIFICATION.md).
+**ChatGPT:** J-Express can already be connected through its MCP endpoint in supported ChatGPT clients. The J-Express plugin package has been prepared for OpenAI directory review; approval and public availability remain pending. The same five scientific skills are intended to be reused, but automatic skill loading has not yet been verified. The ChatGPT package lives in [resonalis/jexpress-chatgpt-plugin](https://github.com/resonalis/jexpress-chatgpt-plugin); see its [submission materials](https://github.com/resonalis/jexpress-chatgpt-plugin/tree/main/chatgpt) and [verification report](https://github.com/resonalis/jexpress-chatgpt-plugin/blob/main/chatgpt/VERIFICATION.md).
 
 **Claude:**
 
@@ -44,9 +44,9 @@ See the [privacy policy](PRIVACY.md) for what the server stores and for how long
 
 ## Product and publisher branding
 
-J-Express is the product, and [its official seven-hexagon mark](assets/jexpress-logo.svg) is the ChatGPT plugin `logo` and `composerIcon`. [Resonalis's website moth emblem](assets/resonalis-logo.webp) identifies the project brand; the two logos must not be interchanged.
+J-Express is the product, and [its official seven-hexagon mark](https://github.com/resonalis/jexpress-chatgpt-plugin/blob/main/assets/jexpress-logo.svg) is the ChatGPT plugin `logo` and `composerIcon`. [Resonalis's website moth emblem](https://github.com/resonalis/jexpress-chatgpt-plugin/blob/main/assets/resonalis-logo.webp) identifies the project brand; the two logos must not be interchanged.
 
-The portable manifest declares **Bjarte Dysvik** as the individual developer and publisher, with **Resonalis** as the project brand. A future legal entity (Resonalis AS) may be considered separately; the current submission does not claim one. The companion Claude icon remains unchanged.
+The portable ChatGPT manifest declares **Bjarte Dysvik** as the individual developer and publisher, with **Resonalis** as the project brand. A future legal entity (Resonalis AS) may be considered separately; the current submission does not claim one. The companion Claude icon remains unchanged.
 
 ## Support
 
