@@ -32,7 +32,7 @@ You can analyze data without AI, refuse/decline MCP approval, approve only selec
 
 ## Browser workspace and data flows
 
-J-Express runs in your browser. Your loaded datasets, annotations, selections and analyses are processed in the J-Express workspace. The plugin package provides connection information and scientific workflow guidance; it does not install local executable software.
+J-Express runs in your browser. Your loaded datasets, annotations, selections and analyses are processed in the J-Express workspace. The plugin package provides connection information and scientific workflow guidance; it contains no local executable software.
 
 When you authorize an AI client and it invokes a J-Express MCP tool, the request passes through the J-Express server to your connected browser session. The result returns through that server to the requesting AI client. Depending on the tool and permissions granted, results **may include raw numeric matrix values, dataset identifiers, row/column names, sample annotations, quality metrics, analysis results and exported plot images**. Such information is disclosed to the AI provider when returned to its client.
 
