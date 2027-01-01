@@ -1,8 +1,8 @@
-# J-Express AI plugin — Claude and ChatGPT
+# J-Express plugin for Claude
 
-J-Express is a browser-based application for exploring and analyzing numeric matrices: gene expression, bulk and single-cell RNA-seq, proteomics and text embeddings. This repository provides a shared J-Express MCP integration and five scientific analysis skills for AI assistants, including Claude and ChatGPT. The skills guide AI-assisted, reproducible workflows using J-Express tools. Claude plugin installation is available; ChatGPT plugin packaging and public listing are being validated.
+J-Express is a browser-based application for exploring and analyzing numeric matrices: gene expression, bulk and single-cell RNA-seq, proteomics and text embeddings. This repository provides the J-Express MCP integration and five scientific analysis skills for Claude. The skills guide AI-assisted, reproducible workflows using J-Express tools.
 
-**Status: preview (0.1.1).** The skills are still being validated against the J-Express tools. They have not been scientifically validated, and their results should be reviewed by someone qualified to judge them.
+**Status: preview (0.1.2).** The skills are still being validated against the J-Express tools. They have not been scientifically validated, and their results should be reviewed by someone qualified to judge them.
 
 ## What's included
 
@@ -25,28 +25,17 @@ Each skill states what J-Express can and cannot do today. For example, inferenti
 - A J-Express session open in your browser at https://jexpress.resonalis.com/jexpress2026.
 - Sign-in to the MCP server. The first time an AI client connects, you are asked to authorize access to your J-Express browser session (OAuth).
 
-## Install and availability
+## Availability
 
-**ChatGPT:** J-Express can already be connected through its MCP endpoint in supported ChatGPT clients. The J-Express plugin package has been prepared for OpenAI directory review; approval and public availability remain pending. The same five scientific skills are intended to be reused, but automatic skill loading has not yet been verified. The ChatGPT package lives in [resonalis/jexpress-chatgpt-plugin](https://github.com/resonalis/jexpress-chatgpt-plugin); see its [submission materials](https://github.com/resonalis/jexpress-chatgpt-plugin/tree/main/chatgpt) and [verification report](https://github.com/resonalis/jexpress-chatgpt-plugin/blob/main/chatgpt/VERIFICATION.md).
-
-**Claude:**
-
-- **claude.ai, Claude Desktop and Cowork:** add **J-Express** from the plugin directory under **Customize → Plugins**, then connect the J-Express connector on the plugin's **Connectors** tab.
-- **Claude Code:** run `claude plugin marketplace add resonalis/jexpress-plugin`, then `claude plugin install jexpress@jexpress`.
+J-Express is intended for use with Claude through its remote connector. The public Claude directory listing is pending approval.
 
 ## Data and privacy
 
 Your datasets stay in your browser. When an authorized AI client calls a J-Express tool, the request goes to the J-Express server at `jexpress.resonalis.com`, which passes it to your open, authorized J-Express tab. The tab computes the answer and the result travels back the same way to the AI client. Depending on the tool, results contain dataset summaries, quality statistics, bounded slices of matrix values, row or column labels, analysis results or view images.
 
-The plugin itself runs no local code, installs no packages and contacts no other service. Datasets are locked against writes by default. Tools that change data create new child datasets and need an explicit unlock and confirmation; the skills instruct the AI client to request user review before either action.
+The plugin contains connection metadata and scientific workflow guidance, with no local executable software, additional software dependencies or other service connections. Datasets are locked against writes by default. Tools that change data create new child datasets and need an explicit unlock and confirmation; the skills instruct the AI client to request user review before either action.
 
 See the [privacy policy](PRIVACY.md) for what the server stores and for how long.
-
-## Product and publisher branding
-
-J-Express is the product, and [its official seven-hexagon mark](https://github.com/resonalis/jexpress-chatgpt-plugin/blob/main/assets/jexpress-logo.svg) is the ChatGPT plugin `logo` and `composerIcon`. [Resonalis's website moth emblem](https://github.com/resonalis/jexpress-chatgpt-plugin/blob/main/assets/resonalis-logo.webp) identifies the project brand; the two logos must not be interchanged.
-
-The portable ChatGPT manifest declares **Bjarte Dysvik** as the individual developer and publisher, with **Resonalis** as the project brand. A future legal entity (Resonalis AS) may be considered separately; the current submission does not claim one. The companion Claude icon remains unchanged.
 
 ## Support
 
